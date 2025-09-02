@@ -1,0 +1,178 @@
+/* Montserrat font import */
+@import url('https://fonts.googleapis.com/css?family=Montserrat:400,700&display=swap');
+
+body {
+  font-family: 'Montserrat', sans-serif;
+  margin: 0;
+  padding: 0;
+  background: #fff;
+  color: #1a0033;
+}
+
+header {
+  background: #1a0033;
+  color: #FFD700;
+  position: relative;
+}
+
+nav {
+  display: flex;
+  justify-content: flex-end;
+  align-items: center;
+  padding: 2rem 4vw;
+  font-size: 1.1rem;
+}
+
+nav a {
+  color: #FFD700;
+  text-decoration: none;
+  margin-left: 2rem;
+  font-weight: 700;
+  transition: color 0.2s;
+}
+
+nav a:hover {
+  color: #fff;
+}
+
+.hero {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: flex-start;
+  background: linear-gradient(135deg, #1a0033 70%, #FFD700 100%);
+  color: #fff;
+  padding: 0 4vw;
+  position: relative;
+}
+
+.hero h1 {
+  font-size: 3rem;
+  margin-bottom: 1rem;
+  color: #FFD700;
+}
+
+.hero p {
+  font-size: 1.3rem;
+  max-width: 600px;
+  margin-bottom: 2rem;
+}
+
+.cta-btn {
+  background: #b8001c;
+  color: #fff;
+  padding: 1rem 2.5rem;
+  border: none;
+  border-radius: 40px;
+  font-size: 1.2rem;
+  font-weight: 700;
+  cursor: pointer;
+  box-shadow: 0 4px 24px rgba(26,0,51,0.08);
+  transition: background 0.2s;
+}
+
+.cta-btn:hover {
+  background: #FFD700;
+  color: #1a0033;
+}
+
+.floating-cta {
+  position: fixed;
+  bottom: 32px;
+  right: 32px;
+  background: #b8001c;
+  color: #fff;
+  padding: 1rem 2rem;
+  border-radius: 40px;
+  font-size: 1.2rem;
+  font-weight: 700;
+  box-shadow: 0 4px 24px rgba(26,0,51,0.18);
+  z-index: 1000;
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  text-decoration: none;
+  transition: background 0.2s;
+}
+
+.floating-cta:hover {
+  background: #FFD700;
+  color: #1a0033;
+}
+
+section {
+  padding: 4rem 4vw;
+  background: #fff;
+}
+
+section:nth-child(even) {
+  background: #f7f5fa;
+}
+
+h2 {
+  color: #1a0033;
+  font-size: 2.2rem;
+  margin-bottom: 1.5rem;
+}
+
+.cta-section {
+  background: #1a0033;
+  color: #FFD700;
+  text-align: center;
+  padding: 3rem 4vw;
+}
+
+.cta-section .cta-btn {
+  margin-top: 2rem;
+}
+
+.reviews {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+  gap: 2rem;
+  margin-top: 2rem;
+}
+
+.review {
+  background: #fff;
+  border-radius: 16px;
+  box-shadow: 0 2px 12px rgba(26,0,51,0.08);
+  padding: 2rem;
+  color: #1a0033;
+}
+
+.review .stars {
+  color: #FFD700;
+  font-size: 1.2rem;
+  margin-bottom: 0.5rem;
+}
+
+@media (max-width: 900px) {
+  .hero h1 {
+    font-size: 2.2rem;
+  }
+  nav {
+    flex-direction: column;
+    align-items: flex-start;
+    padding: 1rem 2vw;
+  }
+  section {
+    padding: 2rem 2vw;
+  }
+}
+
+@media (max-width: 600px) {
+  .hero {
+    padding: 0 1vw;
+  }
+  .floating-cta {
+    right: 8px;
+    bottom: 8px;
+    padding: 0.7rem 1.2rem;
+    font-size: 1rem;
+  }
+  .hero h1 {
+    font-size: 1.5rem;
+  }
+}
